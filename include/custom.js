@@ -1,2 +1,2 @@
 // I am from master branch!
-alert("Hello from master branch!");
+console.log("Hello from Master branch!");
